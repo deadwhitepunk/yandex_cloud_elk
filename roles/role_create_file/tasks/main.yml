@@ -1,0 +1,7 @@
+---
+- name: Create file
+  my_file_creator:
+      name: "{{ name_of_file }}"
+      path: "{{ path_to_file }}"
+      content: "{{ content }}"
+      state: "{{ state }}"

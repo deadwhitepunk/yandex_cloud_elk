@@ -1,0 +1,6 @@
+---
+# vars file for role_create_file
+name_of_file: "test.txt"
+path_to_file: "/home/sadmin"
+content: "Hello world!"
+state: "present"

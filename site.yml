@@ -1,0 +1,5 @@
+---
+- name: Test module
+  hosts: localhost
+  roles:
+    - role: role_create_file
