@@ -1,0 +1,12 @@
+---
+- name: Test module
+  hosts: localhost
+  collections:
+    - my_own_namespace.yandex_cloud_elk
+  tasks:
+    - name: Create test.txt with content
+      my_file_creator:
+        name: test.txt
+        path: /home/sadmin
+        content: "Hello world!"
+        state: present
